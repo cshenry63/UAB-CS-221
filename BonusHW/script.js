@@ -13,6 +13,8 @@ const newQuoteBtn = document.getElementById('new-quote-btn');
 
 // Function to fetch a new quote from the API
 async function fetchQuote() {
+    newQuoteBtn.disabled = true;
+
     try {
        const response = await fetch(API_URL, { cache: 'no-store' });
        if (!response.ok) {
