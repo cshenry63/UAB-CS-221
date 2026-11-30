@@ -28,6 +28,8 @@ async function fetchQuote() {
 // Function to display the quote and author in the DOM
 function displayQuote(quote, author) {
     // TODO: Update the DOM elements with the quote and author
+    quoteText.textContent = quote;
+    quoteAuthor.textContent = author;
 }
 
 // Event Listeners
@@ -37,4 +39,5 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // TODO: Add event listener to the "New Quote" button
     // It should call fetchQuote() when clicked
+        newQuoteBtn.addEventListener('click', fetchQuote);
 });
